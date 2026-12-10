@@ -3,7 +3,7 @@
  "package": "drafthorse",
  "version": "1.0.0",
  "title": "مكتبة drafthorse للغة APL",
- "description": "مكتبة drafthorse للغة APL. كلمات عربية للغة APL تلف حزمة drafthorse.",
+ "description": "فواتير ZUGFeRD الإلكترونية بأسماء عربية: إرفاق XML بالـ PDF والضرائب المطبّقة.",
  "entry": "drafthorse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
